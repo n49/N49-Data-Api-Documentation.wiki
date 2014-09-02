@@ -1,10 +1,10 @@
-# Welcome to the N49-Data-Api-Documentation wiki!
+## Welcome to the N49-Data-Api-Documentation wiki!
 
-## What is the purpose of this API?
+### What is the purpose of this API?
 
 The API allows trusted partners of N49.ca to publish, update, and delete listings in our network of local business directories. This includes adding photos, phone numbers, videos, updating business hours, address, etc.
 
-## How do I get started?
+### How do I get started?
 
 Start by sending an email to [Ryan Marr](mailto:ryan@n49.com), head of product at n49. He will hook you up with an API key which when combined with the following documentation will give you access to the API.
 
