@@ -1,4 +1,4 @@
-* HOME
+* [[HOME|home]]
     * Integration Actions
         * Search
         * Details
