@@ -14,18 +14,15 @@ The n49 SEARCH API allows partners to search n49 for existing listings. The SEAR
 
 |Name	|Required?	|Description	|Example|
 |-------|---------------|---------------|-------|
-|name	|No	        | Business name	|"Yext" |
-|address	|No	|Street address to search	|"75 9th Ave"|
-|address2	|No	|Address line 2 to search	|"7th Floor"|
-|sublocality	|No	|Sublocality (e.g., neighborhood or district) in which to search	|"pos. Lesnoe"| 
-|city	|No	|City in which to search	|"New York"|
-|state	|No	|State, region, or province in which to search. Abbreviations are used for some countries (see Supported Countries).	|"NY" , "NSW" (Australia)|
-|zip	|No	|ZIP or postal code in which to search	|"10011" , "K8N5W6" (Canada)|
-|countryCode	|No	|Country in which to search (ISO 3166-1 alpha-2 code). See Supported Countries for valid values.	"GB" (United Kingdom)|
-|latlng	|No	|Latitude/longitude to center the search	|-33.8670522,151.1957362|
-|radius	|No	|Radius to search (in meters). Default value is 2500.	1600|
-|phone	|No	|Location's phone number. For international numbers, this number reflects how the number is dialed within the country (i.e., no country code or punctuation).	|"2126518966"|
-NOTE: A valid search consists of phone and countryCode only, name and latlng, or name and address fields. At a minimum, you must support phone and countryCode queries and name and latlng queries.
+|api_key|yes | API Key provided by n49 | |
+|name	|No	        | Business name	|"n49.ca" |
+|city	|No	|City in which to search	|"Toronto"|
+|state	|No	|State, region, or province in which to search	|"ONT"|
+|zip	|No	|ZIP or postal code in which to search	|"10011" , "m5n1b1" (Canada)|
+|latlng	|No	|Latitude/longitude to center the search	|43.7035597, -79.4133319|
+|radius	|No	|Radius to search (in meters). Default value is 2500.	|1600|
+|phone	|No	|Location's phone number. For international numbers, this number reflects how the number is dialed within the country (i.e., no country code or punctuation).	|"4163852433"|
+NOTE: A valid search consists of phone only, name and latlng, or name and address fields.
 
 # Response
 
@@ -38,7 +35,7 @@ Each result contains the following fields:
 |Field	|Description|
 |-------|-----------|
 |id	| N49 ID for the result| 
-|listing status    |	Status of the listing (see back to field in the Listing format)|
+|status    |	Status of the listing. AVAILABLE: This listing is available and can be claimed. ACTIVE: You have already claimed this listing. BLOCKED: The listing has an existing relationship with n49.ca and may not be claimed.|
 |name	   	|The name of the result listing.|
 |address           | The street address of the result listing.|
 |address2	|Address line 2 for the result listing|
