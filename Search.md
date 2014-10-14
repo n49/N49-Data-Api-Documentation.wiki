@@ -41,9 +41,9 @@ Each result contains the following fields:
 |address2	|Address line 2 for the result listing|
 |sublocality	|The sublocality (e.g., neighborhood or district) of the result listing|
 |city		|The city of the result listing|
-|state	|  for US and CA	The state, region, or province of the result listing|
-|zip	|The ZIP or postal code of the result listing. Contac t the Implementation team for valid formats.|
-|countryCode	|The country of the result listing (ISO 3166-1 alpha-2 code). See Supported Countries for valid values.|
+|state	|  The state, region, or province of the result listing|
+|zip	|The ZIP or postal code of the result listing.|
+|countryCode	|The country of the result listing (ISO 3166-1 alpha-2 code).|
 |latitude	|The latitude of the result listing|
 |longitude	|The longitude of the result listing|
 |phone		|The primary phone number of the listing. For international numbers, the number should match how a person within the country would dial it (i.e., no area code or punctuation).|
