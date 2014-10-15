@@ -17,7 +17,7 @@ The n49 SEARCH API allows partners to search n49 for existing listings. The SEAR
 |api_key|yes | API Key provided by n49 | |
 |name	|No	        | Business name	|"n49.ca" |
 |city	|No	|City in which to search	|"Toronto"|
-|state	|No	|State, region, or province in which to search	|"ONT"|
+|state	|No	|State, region, or province in which to search	|"ON"|
 |zip	|No	|ZIP or postal code in which to search	|"10011" , "m5n1b1" (Canada)|
 |latitude|No |Latitude to center the search |43.7035597|
 |longitude	|No	|longitude to center the search	|-79.4133319|
