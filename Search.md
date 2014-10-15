@@ -19,7 +19,7 @@ The n49 SEARCH API allows partners to search n49 for existing listings. The SEAR
 |city	|No	|City in which to search	|"Toronto"|
 |state	|No	|State, region, or province in which to search	|"ONT"|
 |zip	|No	|ZIP or postal code in which to search	|"10011" , "m5n1b1" (Canada)|
-|latitude|NO |Latitude to center the search |43.7035597|
+|latitude|No |Latitude to center the search |43.7035597|
 |longitude	|No	|longitude to center the search	|-79.4133319|
 |radius	|No	|Radius to search (in meters). Default value is 2500.	|1600|
 |phone	|No	|Location's phone number. For international numbers, this number reflects how the number is dialed within the country (i.e., no country code or punctuation).	|"4163852433"|
