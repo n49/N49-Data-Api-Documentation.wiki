@@ -4,7 +4,7 @@
         * [[Details|details]]
         * [[Add|add]]
         * [[Update|update]]
-        * [[Cancel|cancel]]
+        * [[Delete|delete]]
         * [[Suppress|suppress]]
         * [[Reviews|reviews]] 
     * References
