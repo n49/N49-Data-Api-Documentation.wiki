@@ -13,9 +13,7 @@ The ADD request is used when you ADD a new Listing to n49.ca.
 
 
 Content-Type:
-application/json
-
-**Body**	
+application/json	
 
 The JSON representation of the Listing being added.
 Finding a match on the site: When you request that a Listing be added to n49.ca, first check to see if there is already a listing for the specified location. If the body of the request does not contain a bID, it means we will create a new listing the business. If you do provide a bID, you will claim the listing with that bID. In either case, n49.ca will respect the match, or lack thereof, included in the request.
