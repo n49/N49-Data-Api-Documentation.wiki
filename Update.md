@@ -8,8 +8,8 @@ Note that if the UPDATE request causes you to independently change a listing pro
 
 |Property	|Value|
 |-----------|-----|
-|Method	|POST|
-|URL	|http://data-api.n49.ca/businesses/add |
+|Method	|PUT|
+|URL	|http://data-api.n49.ca/businesses/update |
 
 
 Content-Type:
