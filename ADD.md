@@ -40,6 +40,7 @@ If you send an ADD request for a listing whose status is ACTIVE (i.e., the listi
 A JSON document containing:
 
 |Field 	|Description|
+|-------|-----------|
 |status	| The current status of the PowerListing. One of: LIVE: The Listing is fully activated according to the standards. REJECTED - The Listing did not pass our validation. BLOCKED - We cannot create the Listing. |
 |id     | The bID for the new Listing. If the listing already exists on the site, bID will match that listing's ID in the system. |
 |url    | The URL where the listing can be seen on the site |
