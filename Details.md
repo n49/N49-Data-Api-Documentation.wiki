@@ -72,57 +72,38 @@ Fields with no value: Unless otherwise noted, please we'll return null for field
 
 #Examples
 
-{
-  "id": 567482,
-  "name": "Yext",
-  "address": "75 9th Avenue",
-  "address2": "7th Floor",
-  "sublocality": null,
-  "city": "New York",
-  "state": "NY",
-  "zip": "10011",
-  "countryCode": "US",
-  "phone": "2126518966",
-  "url": "http://www.partnersite.com/profile/567482",
-  "rating": 3.5,
-  "total_reviews": 22,
-  "categories": [
     {
-      "id": 547803,
-      "name": "Listing Management"
-    },
-    {
-      "id": 242383,
-      "name": "Business Services"
+    "id": "888303",
+    "status": "AVAILABLE",
+    "name": "N49.ca",
+    "address": "505 Eglinton Ave. W",
+    "address2": "Suite 402",
+    "sublocality": "Forest Hill (and Forest Hill Village)",
+    "city": "Toronto",
+    "state": "ON",
+    "zip": "M5N 1B1",
+    "countryCode": "CA",
+    "phone": "4163852433",
+    "url": "http://www.n49.ca/biz/n49ca/on/toronto/505-eglinton-ave-w/",
+    "rating": 7.8,
+    "total_reviews": 11,
+    "categories": [
+        {
+            "cid": "2810",
+            "name": "Directory Advertising Service providers"
+        }
+    ],
+    "website": "http://www.n49.ca",
+    "description": "Local Reviews Across Canada",
+    "photos": null,
+    "yearEstablished": "2001",
+    "specialOfferMessage": null,
+    "specialOfferUrl": null,
+    "contact_email": "rick@n49.com",
+    "latitude": "43.7034153225",
+    "longitude": "-79.4135378393",
+    "video": null,
+    "payment_options": null,
+    "twitter": null,
+    "facebook": null
     }
-  ],
-  "website": "http://www.yext.com",
-  "description": "Yext is the company behind PowerListings.",
-  "photos": [
-    {
-      "url": "http://www.partnersite.com/photos/438294872",
-      "width": 640,
-      "height": 480
-    },
-    {
-      "url": "http://www.partnersite.com/photos/43824322",
-      "width": 320,
-      "height": 320
-    }
-  ],
-  "yearEstablished": "2006",
-  "specialOfferMessage": "Sample Sale Til Christmas!", 
-  "specialOfferUrl": "http://www.merchant.com",
-  "contact_email": "info@yext.com",
-  "latitude": 40.741959,
-  "longitude": -74.004855,
-  "video": "http://www.youtube.com/watch?v=0-fLpUAVgXk",
-  "payment_options": [
-    "American Express",
-    "Discover",
-    "MasterCard",
-    "Visa"
-  ],
-  "twitter": "yext",
-  "facebook": "http://www.facebook.com/yextinc"
-}
