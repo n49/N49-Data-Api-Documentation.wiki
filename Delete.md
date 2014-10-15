@@ -11,8 +11,10 @@ Removing or deleting: DELETEing a listing does not remove the listing.
 |Property	|Value   |
 |-----------|--------|
 |Method |DELETE|
-|URL|http://data-api.n49.ca/businesses/delete/<bID>/ | 
+|URL|http://data-api.n49.ca/businesses/delete/bID/ | 
 |api_key | your n49.ca api key|
+
+NOTE: The above bID needs to be replaced with the bID of the listing you wish to DELETE
 
 
 In response to this request, our server will return a response with one of the following status codes.
