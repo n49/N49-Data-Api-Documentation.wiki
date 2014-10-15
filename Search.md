@@ -35,7 +35,7 @@ Each result contains the following fields:
 
 |Field	|Description|
 |-------|-----------|
-|id	| N49 ID for the result| 
+|id	| N49 bID for the result| 
 |status    |	Status of the listing. AVAILABLE: This listing is available and can be claimed. ACTIVE: You have already claimed this listing. BLOCKED: The listing has an existing relationship with n49.ca and may not be claimed.|
 |name	   	|The name of the result listing.|
 |address           | The street address of the result listing.|
