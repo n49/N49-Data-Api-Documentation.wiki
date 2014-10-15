@@ -41,7 +41,7 @@ A JSON document containing:
 
 |Field 	|Description|
 |-------|-----------|
-|status	| The current status of the PowerListing. One of: LIVE: The Listing is fully activated according to the standards. REJECTED - The Listing did not pass our validation. BLOCKED - We cannot create the Listing. |
+|status	| The current status of the Listing. One of: LIVE: The Listing is fully activated according to the standards. REJECTED - The Listing did not pass our validation. BLOCKED - We cannot create the Listing. |
 |id     | The bID for the new Listing. If the listing already exists on the site, bID will match that listing's ID in the system. |
 |url    | The URL where the listing can be seen on the site |
 |issues | List of issues that are causing the status to be BLOCKED or REJECTED|
