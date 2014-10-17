@@ -2,7 +2,6 @@
 
 The UPDATE request is used when an existing Listing on n49.ca is to be updated by a partner who has already claimed this business via ADD.
 
-Note that if the UPDATE request causes you to independently change a listing property, you must report the change to Yext via STATUS UPDATE.  Here is an example:
 
 **Properties**
 
