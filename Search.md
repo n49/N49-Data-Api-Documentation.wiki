@@ -24,7 +24,7 @@ The n49 SEARCH API allows partners to search n49 for existing listings. The SEAR
 |longitude	|No	|longitude to center the search	|-79.4133319|
 |radius	|No	|Radius to search (in meters). Default value is 2500.	|1600|
 |phone	|No	|Location's phone number. For international numbers, this number reflects how the number is dialed within the country (i.e., no country code or punctuation).	|"4163852433"|
-NOTE: A valid search consists of phone only, name and latlng, or name and address fields.
+NOTE: A valid search consists of phone only, name and latlng, or name and address fields. Also we currently only support CA, US, and GB as countryCodes.
 
 # Response
 
