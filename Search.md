@@ -15,7 +15,7 @@ The n49 SEARCH API allows partners to search n49 for existing listings. The SEAR
 |Name	|Required?	|Description	|Example|
 |-------|---------------|---------------|-------|
 |api_key|yes | API Key provided by n49 | |
-|countryCode|yes | The country of the result listing (ISO 3166-1 alpha-2 code).| US |
+|countryCode|yes | The country of the result listing (ISO 3166-1 alpha-2 code).| CA |
 |name	|No	        | Business name	|"n49.ca" |
 |city	|No	|City in which to search	|"Toronto"|
 |state	|No	|State, region, or province in which to search	|"ON"|
