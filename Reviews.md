@@ -18,6 +18,8 @@
 |num	|No	|The number of reviews to return|	10|
 |before	|No |An ISO-8601 date-time that filters results to those reviews posted before this time (exclusive). If not specified, no filter is applied.| 2012-09-16T13:15:53Z |
 |property|	No | The name of the property to return reviews from. If not specified, reviews from all properties will be returned.| n49 |
+|pagination|No|The number of reviews to be returned per page. Using pagination helps speed up queries for businesses with a large quantity of reviews.|20|
+|page|No|The page number of the response. With pagination set to 20 a page value of 1 would return reviews 1 through 20, page 2 would return reviews 21 through 40.|1|
 
 `Note: Properties currently available are n49, gopro, autostars, celebrate, and reviewmanager. reviewmanager filters reviews that have been assigned to the businesses website specifically`
 
