@@ -1,8 +1,10 @@
 # DETAILS
 
-The DETAILS API allows you to retrieve listing details from n49.ca using a known existing business ID.
+The DETAILS API allows you to retrieve listing details from n49.ca using a known existing business ID. The business details endpoint will also provide aggregate review rating values which can be restricted to specific properties or omitted to get an aggregate value for all properties.
 
-## Request
+There are two versions of this endpoint, one is a get request for returning the details for one business. The Details endpoint also supports a post request with an array of business ID's.
+
+## Single Business ID Request
 
 **Properties**
 
@@ -12,12 +14,37 @@ The DETAILS API allows you to retrieve listing details from n49.ca using a known
 |URL	|data-api.n49.ca/businesses/details |
 
 
-**Parameters**
+**URL Parameters**
 
-|Name	|Description	|Example|
-|-------|---------------|-------|
-|api_key| API Key provided by n49.ca | |
-|bID | Business ID returned by n49 in search results. |	888303|
+|Name	|Required?|Description	|Example|
+|-------|----|---------------|-------|
+|api_key|Yes| API Key provided by n49.ca | |
+|bID |Yes|Business ID returned by n49 in search results. |	888303|
+|property|No| Restricts the aggreagte review rating details to the property specified.|n49|
+
+## Multi Business ID Request
+
+**Properties**
+
+|**Property**|	**Value**|
+|------------|-----------|
+|Method	|POST|
+|URL	|data-api.n49.ca/businesses/details |
+
+
+**URL Parameters**
+
+|Name	|Required?|Description	|Example|
+|-------|----|---------------|-------|
+|api_key|Yes| API Key provided by n49.ca | |
+|property|No| Restricts the aggreagte review rating details to the property specified.|n49|
+
+**BODY Parameters**
+
+|TYPE|Required?|Description|Example|
+|----|----|----|----|
+|JSON object|Yes|a list of the business ID's that you wish to get the details for. It must be formatted as in the example here. |{"companyIds":[925304,928277,738211,22607,923144]}|
+
 
 
 # Response
@@ -53,6 +80,7 @@ Fields with no value: Unless otherwise noted, please we'll return null for field
 |phone	|The primary phone number of the listing. For international numbers, this number reflects how the number is dialed within the country (i.e., no country code or punctuation).|
 |url	|The URL where the listing’s details page can be viewed|
 |rating	|The current rating for the listing this is out of 10|
+|Star Rating| The aggregate rating for the business. This is restricted to the property value specifified in the URL Parameters. If no property was specified, this will be an aggregate of all reviews across all properties.|
 |total_reviews	|The total number of reviews for the listing|
 |categories	|The categories of the result listing. Includes the cIDs of the categories in the response.|
 |website	|The website associated with the result listing|
