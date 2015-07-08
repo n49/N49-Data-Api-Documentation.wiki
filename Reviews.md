@@ -14,7 +14,7 @@
 |Name	|Required?	|Description	|Example|
 |-------|-----------|---------------|-------|
 |api_key|Yes  | The API Key Provided by n49| |
-|listingId	|Yes	|The listing bID on n49.ca|	888303 |
+|bID	|Yes	|The listing bID on n49|	888303 |
 |num	|No	|The number of reviews to return|	10|
 |before	|No |An ISO-8601 date-time that filters results to those reviews posted before this time (exclusive). If not specified, no filter is applied.| 2012-09-16T13:15:53Z |
 |property|	No | The name of the property to return reviews from. If not specified, reviews from all properties will be returned.| n49 |
