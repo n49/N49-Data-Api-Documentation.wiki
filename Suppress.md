@@ -15,7 +15,7 @@ The request will be a JSON document with the following properties.
 
 |Name	|Required?	|Description    |
 |-------|-----------|---------------|
-|listingId	|Yes	|The bID that should be suppressed |
+|bID	|Yes	|The bID that should be suppressed |
 |status	|Yes	| A boolean value:  true, if the listing should be suppressed |
 |canonicalListingId |Yes  | The bID of the listing that the suppressed listing URL should redirect to|
 |reason	|No |	A human-provided explanation of the suppression. For example, "Invalid listing, identified by client"
