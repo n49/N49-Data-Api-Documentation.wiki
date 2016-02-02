@@ -37,7 +37,7 @@ There are two versions of this endpoint, one is a get request for returning the 
 |Name	|Required?|Description	|Example|
 |-------|----|---------------|-------|
 |api_key|Yes| API Key provided by n49.ca | |
-|property|No| Restricts the aggreagte review rating details to the property specified.|n49|
+|property|No| Restricts the aggregate review rating details to the property specified.|n49|
 
 **BODY Parameters**
 
@@ -82,7 +82,7 @@ Fields with no value: Unless otherwise noted, please we'll return null for field
 |rating	|The current rating for the listing this is out of 10|
 |Star Rating| The aggregate rating for the business. This is restricted to the property value specifified in the URL Parameters. If no property was specified, this will be an aggregate of all reviews across all properties.|
 |total_reviews	|The total number of reviews for the listing|
-|categories	|The categories of the result listing. Includes the cIDs of the categories in the response.|
+|categories	|An array of objects with categories of the result listing. Includes the cIDs and the name of the categories in the response.|
 |website	|The website associated with the result listing|
 |description	|The business description associated with the result listing|
 |photos	|Array of objects of photos associated with the result listing. Elements in the array are objects that have multiple properties such as height, width, type and src  |
