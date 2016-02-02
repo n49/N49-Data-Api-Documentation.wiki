@@ -54,7 +54,7 @@ There are two versions of this endpoint, one is a get request for returning the 
 |Status Code	|Condition	|Example Cause|
 |---------------|-----------|-------------|
 |200 |OK	|The response contains the listing details.|	 
-|400 |BAD REQUEST	|You are unable to decode the request.	| 
+|400 |BAD REQUEST	|Malformed request.	| 
 |404 |NOT FOUND	|The specified listing does not exist on our site.|	 
 |5xx |SERVER ERROR	|Temporary error -- try again later.	Server outage, etc.|
 
