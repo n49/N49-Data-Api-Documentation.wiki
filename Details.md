@@ -85,7 +85,7 @@ Fields with no value: Unless otherwise noted, please we'll return null for field
 |categories	|The categories of the result listing. Includes the cIDs of the categories in the response.|
 |website	|The website associated with the result listing|
 |description	|The business description associated with the result listing|
-|photos	|Array of photos associated with the result listing. Elements in the array are simply a URL to the photo. |
+|photos	|Array of objects of photos associated with the result listing. Elements in the array are objects that have multiple properties such as height, width, type and src  |
 |yearEstablished	|The year that the location opened (e.g., 1982)|
 |specialOfferMessage	|The "message" portion of the specialOffer if there is one|
 |specialOfferUrl	|The "URL" portion of the specialOffer if there is one|
